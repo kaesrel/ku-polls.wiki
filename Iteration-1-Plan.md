@@ -19,7 +19,7 @@ A functional web application for polling that can correctly count and display vo
 6. All work is checked in, reviewed, and committed to GitHub.
 
 ### Tasks
-To be added
+See project board: [Iteration 1](../../projects/1)
 
 ### Retrospective and TA Suggestions
 To be added
