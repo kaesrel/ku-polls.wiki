@@ -1,4 +1,4 @@
-##  Iteration 1 Plan (Draft)
+##  Iteration 1 Plan
 
 ### Goal:
 Improves the navigation and page layout, and add an ending date for voting on a poll. Another objective is to externalize configuration data for security and portability. There is still no authentication yet, so any visitor can submit their vote/response, and view the results.
