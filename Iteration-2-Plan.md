@@ -25,6 +25,5 @@ Improves the navigation and page layout, and add an ending date for voting on a 
 
 ### Tasks
 See project board: [Iteration 2](../../projects/2)
-
 ### Retrospective and TA Suggestions
 To be added
