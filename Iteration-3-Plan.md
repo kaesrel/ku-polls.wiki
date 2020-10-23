@@ -1,31 +1,26 @@
 ##  Iteration 3 Plan
 
 ### Goal:
-TBA
-
-Improves the navigation and page layout, and add an ending date for voting on a poll. Another objective is to externalize configuration data for security and portability. There is still no authentication yet, so any visitor can submit their vote/response, and view the results.
+Add “ModelBackend” user authentication and restrict user to only 1 vote per poll.
 
 ## Features 
-TBA
-1. Visitor can has a choice to vote or view poll results.
-2. Visitor can cancel voting and go back to the poll list page.
-3. Visitor can go back from result page to poll list page directly.
-4. Only time-valid polls are shown (e.g. only polls that have not passed the end date).
-5. Visitors can vote on time-valid polls only, (e.g. in case that an invalid poll is selected, a redirection to poll list page with a warning will be generated). 
-6. Results page improvements
-    * Votes results are sorted descendingly by score.
-    * Votes results are formatted in two columns; choice and score.
-7. Polls in poll list page are sorted by publication date; newest first.
-8. Configuration data in settings are externalized.
+1. Any visitor can view the poll results
+2. Only an authenticated visitor can vote.
+	* Details of vote (such as date, username, poll id, etc.) will be displayed after vote submission.
+3. Visitor can register/authenticate themselves.
+	* Visitors can see the details of successful and unsuccessful login attempt. 
+		* Such as a warning message about incorrect username or password, or ip-address.
+4. Authenticated visitor can change/resubmit their vote during the voting period.
+5. Authenticated visitor can see the previous vote of the poll he/she voted. 
 
 ### Evaluation Criteria
-TBA
 1. All navigation are linked correctly.
 2. Vote results are counted correctly.
 3. Vote results page and poll list page are sorted correctly.
-4. Warning info and redirection are generated correctly when entering an invalid poll.
-5. All unit tests are passed.
-6. All work are checked in, reviewed, and committed to GitHub.
+4. Authentication works correctly and log message are displayed for invalid authentication. 
+5. Log message display, and redirection are generated correctly when entering an invalid poll.
+6. All unit tests are passed.
+7. All work are checked in, reviewed, and committed to GitHub.
 
 ### Tasks
 See project board: some link
