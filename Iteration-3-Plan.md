@@ -23,7 +23,7 @@ Add “ModelBackend” user authentication and restrict user to only 1 vote per 
 7. All work are checked in, reviewed, and committed to GitHub.
 
 ### Tasks
-See project board: some link
+See project board: [Iteration 3](../../projects/3)
 
 ### Retrospective and TA Suggestions
 To be added
